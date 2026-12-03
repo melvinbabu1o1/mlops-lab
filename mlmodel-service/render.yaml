@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: mlmodel-service
+    runtime: docker
+    dockerfilePath: ./mlmodel-service/Dockerfile
+    dockerContext: ./mlmodel-service
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
