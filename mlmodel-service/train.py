@@ -5,7 +5,7 @@ from sklearn.metrics import mean_absolute_error, r2_score
 import joblib
 
 # 1. Load data
-df = pd.read_csv("Advertising Budget and Sales.csv")
+df = pd.read_csv("data.csv")
 
 # 2. Features and target
 X = df[["TV Ad Budget"]]

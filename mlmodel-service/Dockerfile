@@ -6,7 +6,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY train.py .
-COPY Advertising\ Budget\ and\ Sales.csv .
+COPY data.csv .
 RUN python train.py
 
 COPY main.py .
